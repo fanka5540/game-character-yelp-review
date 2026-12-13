@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/fanka5540/game-character-yelp-review/rank.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 [![reward](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/fanka5540/game-character-yelp-review/reward.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 
-**★★☆☆☆ He named the kingdom's last hope 'Sir Fartsalot,' then acted betrayed when the ancient prophecy sounded stupid.**
+**★☆☆☆☆ He skipped my mother's death cutscene, then asked why I was crying and whether grief drops loot.**
 
 Running `python3 main.py` writes the entry into `/output/entry.txt`; `generate.py` is identical; Python 3 standard library only.
 
