@@ -2,12 +2,12 @@
 
 Rule: entry.txt must be one line of English, 1-199 characters, written as a
 Yelp-style review by a video game character rating the player.
-v4 angle: a grieving character reviews the player who skipped the death cutscene.
+v5 angle: a hero reviews the player who spent the apocalypse deadline fishing.
 """
 
 import os
 
-LINE = "★☆☆☆☆ He skipped my mother's death cutscene, then asked why I was crying and whether grief drops loot."
+LINE = "★★☆☆☆ I'm supposed to save the world in three days, but he's spent two of them fishing for a hat."
 OUTPUT_PATH = "/output/entry.txt"
 
 assert 1 <= len(LINE) <= 199, f"entry must be 1-199 characters, got {len(LINE)}"
